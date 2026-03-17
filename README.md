@@ -1,5 +1,7 @@
 # E-Commerce Data Analysis Dashboard
-
+Akses versi live di:
+🌐 **[E-Commerce Data Analysis Dashboard](https://e-commerce-dashboar.streamlit.app/)**
+ 
 ## Setup Environment
 
 ### Cara Menjalankan
