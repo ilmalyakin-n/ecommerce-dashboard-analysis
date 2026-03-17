@@ -46,3 +46,7 @@ Dashboard ini dibuat sebagai bagian akhir proyek Belajar Fundamental Analisis Da
 - `data/` : Sumber kumpulan data mentah
 - `notebook.ipynb` : Notebook proses eksplorasi dan analisis
 - `requirements.txt` : File berisi semua library yang diperlukan
+
+## Dataset
+Dataset tidak disertakan di repo karena ukurannya besar.
+Download di sini: [[link Google Drive](https://drive.google.com/drive/folders/1_M_ue4ex3LxgfzP__lVBVdQ4szvfB6D1?usp=sharing)]
